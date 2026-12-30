@@ -3,6 +3,8 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 .vscode/
-README.md
-algorithm.md
-requirements.txt
+
+# Ignore only the root-level documentation files
+/README.md
+/algorithm.md
+/requirements.txt
